@@ -1,0 +1,22 @@
+services:
+  gateway:
+    image: ghcr.io/privatebyte-com/gateway:latest
+    container_name: pb-gateway
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    sysctls:
+      - net.ipv4.conf.all.src_valid_mark=1
+    volumes:
+      - ./wg0.conf:/etc/wireguard/wg0.conf:ro
+    restart: unless-stopped
+
+  # Any container sharing `service:gateway` receives inbound TCP & UDP ports
+  # forwarded from your dedicated PrivateByte Static IPv4, bypassing Starlink / 5G CGNAT:
+  app:
+    image: nginx:alpine
+    network_mode: "service:gateway"
+    depends_on:
+      - gateway
+    restart: unless-stopped
