@@ -9,7 +9,10 @@ Lightweight multi-arch (`linux/amd64`, `linux/arm64`) WireGuard sidecar containe
 - **Raw TCP + UDP Support:** Unlike HTTP-only reverse tunnels, game servers (`UDP 2456`, `UDP 8211`, `TCP 25565`) and Plex (`TCP 32400`) receive direct inbound packets with PersistentKeepalive (`25s`).
 - **Diagnostic Tools:**
   - [Am I Behind CGNAT? (5-Second Checker)](https://privatebyte.com/tools/cgnat-checker)
-  - [Global ISP CGNAT Dataset (180+ Carriers)](https://privatebyte.com/research/isp-cgnat-index)
+  - [Global ISP CGNAT Dataset (185 Carriers)](https://privatebyte.com/research/isp-cgnat-index)
+  - [CGNAT & Static IP Technical Q&A Glossary](https://privatebyte.com/glossary/cgnat-static-ip)
+  - [Tunnel Alternatives: Cloudflare Tunnel, ngrok & Tailscale Funnel](https://privatebyte.com/compare)
+  - [Open 3-POP Network & Throughput Benchmarks](https://privatebyte.com/benchmarks)
   - [Client-Side WireGuard `wg0.conf` Generator](https://privatebyte.com/tools/wireguard-config-generator)
   - [Open TCP Port Checker (150 Ports)](https://privatebyte.com/tools/port-checker)
 
